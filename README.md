@@ -55,7 +55,8 @@ cat /tmp/egg-breakfast-out/entry.txt
 ```
 
 Failing loudly on a malformed line is on purpose. Breakfast is
-forgiving; a character limit is not.
+forgiving; a character limit is not. The validation is cheap, and it
+keeps a stray edit from quietly changing the confirmed entry.
 
 ## License
 
